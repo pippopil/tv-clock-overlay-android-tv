@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Голова персонажа -->
+    <path
+        android:fillColor="#FDD835"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M24,10 C15,10 11,17 11,26 L11,40 C11,47 17,52 25,52 C33,52 38,47 38,40 L38,24 C38,15 33,10 24,10 Z" />
+    <!-- Два фирменных волоска сверху -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M20,10 C19,5 25,4 26,9 M25,10 C26,5 31,5 30,10" />
+    <!-- Ухо -->
+    <path
+        android:fillColor="#FDD835"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8"
+        android:pathData="M11,30 C7,30 7,37 11,37" />
+    <!-- Глаза -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8"
+        android:pathData="M23,24 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8"
+        android:pathData="M31,24 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path android:fillColor="#0F172A" android:pathData="M27,24 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path android:fillColor="#0F172A" android:pathData="M35,24 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <!-- Бородка / щетина -->
+    <path
+        android:fillColor="#D4A373"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8"
+        android:pathData="M20,36 C20,32 39,32 40,38 C41,44 35,48 26,48 C21,48 20,42 20,36 Z" />
+    <!-- Розовый пончик в руке -->
+    <path
+        android:fillColor="#E59866"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8"
+        android:pathData="M37,42 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M39,41 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path
+        android:fillColor="#0B0E14"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M45,42 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Посыпка -->
+    <path android:strokeColor="#FDE047" android:strokeWidth="1.6" android:pathData="M43,36 L45,38" />
+    <path android:strokeColor="#38BDF8" android:strokeWidth="1.6" android:pathData="M51,37 L53,35" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:pathData="M52,47 L54,45" />
+</vector>

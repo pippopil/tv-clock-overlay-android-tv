@@ -1,0 +1,2 @@
+-keep class com.tvclock.overlay.TvAlert { *; }
+-keepclassmembers class com.tvclock.overlay.TvAlert { *; }

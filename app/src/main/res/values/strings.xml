@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TV Часы</string>
+    <string name="donut_alert_desc">Иконка Гомера с пончиком — активное напоминание</string>
+    <string name="accessibility_service_desc">Позволяет сбрасывать активное напоминание с пульта ТВ выбранной кнопкой, не мешая другим приложениям.</string>
+</resources>

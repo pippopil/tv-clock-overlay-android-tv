@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0E14"
+    android:padding="40dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TV Часы — Настройка оверлея"
+            android:textColor="#F8FAFC"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/switch_overlay"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:focusable="true"
+            android:text="Показывать часы поверх всех приложений"
+            android:textColor="#E2E8F0" />
+
+        <Switch
+            android:id="@+id/switch_autostart"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:focusable="true"
+            android:text="Автозапуск при включении ТВ"
+            android:textColor="#E2E8F0" />
+
+        <Switch
+            android:id="@+id/switch_24h"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:focusable="true"
+            android:text="24-часовой формат времени"
+            android:textColor="#E2E8F0" />
+
+        <TextView
+            android:id="@+id/tv_clock_size_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Размер цифр часов: 28 sp"
+            android:textColor="#E2E8F0" />
+
+        <SeekBar
+            android:id="@+id/seek_clock_size"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:focusable="true"
+            android:max="30" />
+
+        <TextView
+            android:id="@+id/tv_donut_size_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Размер иконки Гомера: 40 dp"
+            android:textColor="#E2E8F0" />
+
+        <SeekBar
+            android:id="@+id/seek_donut_size"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:focusable="true"
+            android:max="48" />
+
+        <TextView
+            android:id="@+id/tv_corner_radius_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Скругление углов: 12 dp"
+            android:textColor="#E2E8F0" />
+
+        <SeekBar
+            android:id="@+id/seek_corner_radius"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:focusable="true"
+            android:max="28" />
+
+        <EditText
+            android:id="@+id/et_alert_title"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:hint="Название таймера или напоминания"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/et_timer_minutes"
+            android:layout_width="220dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:hint="Минуты (например, 15)"
+            android:inputType="number"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_add_timer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:focusable="true"
+                android:text="Запустить таймер" />
+
+            <Button
+                android:id="@+id/btn_test_donut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:focusable="true"
+                android:text="Тест иконки с пончиком" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_grant_overlay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:focusable="true"
+                android:text="1. Разрешить поверх окон" />
+
+            <Button
+                android:id="@+id/btn_grant_accessibility"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:focusable="true"
+                android:text="2. Разрешить сброс с пульта" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
